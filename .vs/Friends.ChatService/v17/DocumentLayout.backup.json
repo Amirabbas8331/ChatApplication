@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Repos\\Friends.ChatService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}|BlazorSignalRApp\\BlazorSignalRApp.Client\\BlazorSignalRApp.Client.csproj|e:\\repos\\friends.chatservice\\blazorsignalrapp\\blazorsignalrapp.client\\pages\\signin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}|BlazorSignalRApp\\BlazorSignalRApp.Client\\BlazorSignalRApp.Client.csproj|solutionrelative:blazorsignalrapp\\blazorsignalrapp.client\\pages\\signin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6AC0088-8BDE-49F0-85DB-291124961000}|BlazorSignalRApp\\BlazorSignalRApp\\BlazorSignalRApp.csproj|e:\\repos\\friends.chatservice\\blazorsignalrapp\\blazorsignalrapp\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6AC0088-8BDE-49F0-85DB-291124961000}|BlazorSignalRApp\\BlazorSignalRApp\\BlazorSignalRApp.csproj|solutionrelative:blazorsignalrapp\\blazorsignalrapp\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6AC0088-8BDE-49F0-85DB-291124961000}|BlazorSignalRApp\\BlazorSignalRApp\\BlazorSignalRApp.csproj|e:\\repos\\friends.chatservice\\blazorsignalrapp\\blazorsignalrapp\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6AC0088-8BDE-49F0-85DB-291124961000}|BlazorSignalRApp\\BlazorSignalRApp\\BlazorSignalRApp.csproj|solutionrelative:blazorsignalrapp\\blazorsignalrapp\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignIn.razor",
+              "DocumentMoniker": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp.Client\\Pages\\SignIn.razor",
+              "RelativeDocumentMoniker": "BlazorSignalRApp\\BlazorSignalRApp.Client\\Pages\\SignIn.razor",
+              "ToolTip": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp.Client\\Pages\\SignIn.razor",
+              "RelativeToolTip": "BlazorSignalRApp\\BlazorSignalRApp.Client\\Pages\\SignIn.razor",
+              "ViewState": "AgIAADYAAAAAAAAAAAArwEMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T18:18:52.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp\\Model\\User.cs",
+              "RelativeDocumentMoniker": "BlazorSignalRApp\\BlazorSignalRApp\\Model\\User.cs",
+              "ToolTip": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp\\Model\\User.cs",
+              "RelativeToolTip": "BlazorSignalRApp\\BlazorSignalRApp\\Model\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T17:54:08.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "BlazorSignalRApp\\BlazorSignalRApp\\Controllers\\RegisterController.cs",
+              "ToolTip": "E:\\Repos\\Friends.ChatService\\BlazorSignalRApp\\BlazorSignalRApp\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "BlazorSignalRApp\\BlazorSignalRApp\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIAxwBkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:27:03.239Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

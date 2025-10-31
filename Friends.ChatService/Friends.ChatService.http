@@ -1,0 +1,6 @@
+@Friends.ChatService_HostAddress = http://localhost:5234
+
+GET {{Friends.ChatService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

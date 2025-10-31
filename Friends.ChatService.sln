@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Friends.ChatService", "Friends.ChatService\Friends.ChatService.csproj", "{37620827-74D8-43DB-B416-29AFD5FECB41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorSignalRApp", "BlazorSignalRApp\BlazorSignalRApp\BlazorSignalRApp.csproj", "{D6AC0088-8BDE-49F0-85DB-291124961000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorSignalRApp.Client", "BlazorSignalRApp\BlazorSignalRApp.Client\BlazorSignalRApp.Client.csproj", "{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37620827-74D8-43DB-B416-29AFD5FECB41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37620827-74D8-43DB-B416-29AFD5FECB41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37620827-74D8-43DB-B416-29AFD5FECB41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37620827-74D8-43DB-B416-29AFD5FECB41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6AC0088-8BDE-49F0-85DB-291124961000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6AC0088-8BDE-49F0-85DB-291124961000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6AC0088-8BDE-49F0-85DB-291124961000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6AC0088-8BDE-49F0-85DB-291124961000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{537E325B-AEB8-4D13-A5FB-FF30374D6CB0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CA6C2D1-8DCE-4B29-BDC6-9A8CF4D658AF}
+	EndGlobalSection
+EndGlobal

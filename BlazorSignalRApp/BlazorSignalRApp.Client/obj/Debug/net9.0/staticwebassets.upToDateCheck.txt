@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+E:\Repos\Friends.ChatService\BlazorSignalRApp\BlazorSignalRApp.Client\wwwroot\appsettings.Development.json
+E:\Repos\Friends.ChatService\BlazorSignalRApp\BlazorSignalRApp.Client\wwwroot\appsettings.json
