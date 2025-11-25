@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BlazorSignalRApp\\BlazorSignalRApp\\BlazorSignalRApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BlazorSignalRApp\\BlazorSignalRApp.Client\\BlazorSignalRApp.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -23,7 +23,6 @@ E:\Repos\Friends.ChatService\Friends.ChatService\bin\Debug\net9.0\Microsoft.Exte
 E:\Repos\Friends.ChatService\Friends.ChatService\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
 E:\Repos\Friends.ChatService\Friends.ChatService\bin\Debug\net9.0\Microsoft.OpenApi.dll
 E:\Repos\Friends.ChatService\Friends.ChatService\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
-E:\Repos\Friends.ChatService\Friends.ChatService\bin\Debug\net9.0\System.Threading.Channels.dll
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\Friends.ChatService.csproj.AssemblyReference.cache
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\rpswa.dswa.cache.json
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\Friends.ChatService.GeneratedMSBuildEditorConfig.editorconfig
@@ -47,3 +46,5 @@ E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\refint\Friends
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\Friends.ChatService.pdb
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\Friends.ChatService.genruntimeconfig.cache
 E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\ref\Friends.ChatService.dll
+E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\Friends.ChatService.sourcelink.json
+E:\Repos\Friends.ChatService\Friends.ChatService\obj\Debug\net9.0\swae.build.ex.cache

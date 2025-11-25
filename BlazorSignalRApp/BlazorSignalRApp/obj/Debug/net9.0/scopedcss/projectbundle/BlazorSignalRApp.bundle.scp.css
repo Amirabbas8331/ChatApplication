@@ -1,4 +1,4 @@
-/* _content/BlazorSignalRApp/Components/Layout/MainLayout.razor.rz.scp.css */
+/* /Components/Layout/MainLayout.razor.rz.scp.css */
 .page[b-qbwsc2tixy] {
     position: relative;
     display: flex;
@@ -97,7 +97,7 @@ main[b-qbwsc2tixy] {
         right: 0.75rem;
         top: 0.5rem;
     }
-/* _content/BlazorSignalRApp/Components/Layout/NavMenu.razor.rz.scp.css */
+/* /Components/Layout/NavMenu.razor.rz.scp.css */
 .navbar-toggler[b-w57znr3wi9] {
     appearance: none;
     cursor: pointer;

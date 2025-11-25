@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Friends.ChatService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1366b67297a22a0eea736e6c94f6a6888835b8d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Friends.ChatService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Friends.ChatService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

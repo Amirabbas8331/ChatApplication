@@ -22,7 +22,7 @@ public partial class AuthController : ControllerBase
         _tokenProvider = tokenProvider;
         _hasher=hasher;
     }
-    [HttpPost("login")]
+    [HttpPost("GetMessages")]
     public async Task<IActionResult> Login([FromBody] LoginModel request)
     {
 
@@ -35,8 +35,12 @@ public partial class AuthController : ControllerBase
         {
             return Unauthorized();
         }
-        return Ok(new { Token = token });
+        return Ok(new { Token = token,user.UserName });
      
+    }
+    public async Task<IEnumerable<User>> GetMessages()
+    {
+      return await _dbcontext.Users.ToListAsync();
     }
 }
 

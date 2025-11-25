@@ -1,0 +1,2 @@
+E:\Repos\Friends.ChatService\BlazorSignalRApp\BlazorSignalRApp.Client\bin\Debug\net9.0\publish\segmentation-rules.json
+E:\Repos\Friends.ChatService\BlazorSignalRApp\BlazorSignalRApp.Client\bin\Debug\net9.0\publish\web.config

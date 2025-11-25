@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "lOzr+tCgS4Y=",
+  "dgSpecHash": "fmo/VS6QL9E=",
   "success": true,
   "projectFilePath": "E:\\Repos\\Friends.ChatService\\Friends.ChatService\\Friends.ChatService.csproj",
   "expectedPackageFiles": [
@@ -23,5 +23,15 @@
     "C:\\Users\\msigaming\\.nuget\\packages\\system.net.serversentevents\\9.0.9\\system.net.serversentevents.9.0.9.nupkg.sha512",
     "C:\\Users\\msigaming\\.nuget\\packages\\system.threading.channels\\9.0.9\\system.threading.channels.9.0.9.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "E:\\Repos\\Friends.ChatService\\Friends.ChatService\\Friends.ChatService.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Repos\\Friends.ChatService\\Friends.ChatService\\Friends.ChatService.csproj",
+      "targetGraphs": []
+    }
+  ]
 }

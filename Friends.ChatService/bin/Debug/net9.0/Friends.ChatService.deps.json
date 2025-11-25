@@ -79,8 +79,7 @@
           "Microsoft.AspNetCore.SignalR.Common": "9.0.9",
           "Microsoft.AspNetCore.SignalR.Protocols.Json": "9.0.9",
           "Microsoft.Extensions.DependencyInjection": "9.0.9",
-          "Microsoft.Extensions.Logging": "9.0.9",
-          "System.Threading.Channels": "9.0.9"
+          "Microsoft.Extensions.Logging": "9.0.9"
         },
         "runtime": {
           "lib/net9.0/Microsoft.AspNetCore.SignalR.Client.Core.dll": {
@@ -195,14 +194,6 @@
         "runtime": {
           "lib/net9.0/System.Net.ServerSentEvents.dll": {
             "assemblyVersion": "9.0.0.9",
-            "fileVersion": "9.0.925.41916"
-          }
-        }
-      },
-      "System.Threading.Channels/9.0.9": {
-        "runtime": {
-          "lib/net9.0/System.Threading.Channels.dll": {
-            "assemblyVersion": "9.0.0.0",
             "fileVersion": "9.0.925.41916"
           }
         }
@@ -333,13 +324,6 @@
       "sha512": "sha512-zEISfefh8BYD5m+GMsYJnodiTaz2fDBEOrLgYH7VsQhMIzNkcuSsg9Df/d3zywYX5ohCyCJ5AOax50XLKnXyjw==",
       "path": "system.net.serversentevents/9.0.9",
       "hashPath": "system.net.serversentevents.9.0.9.nupkg.sha512"
-    },
-    "System.Threading.Channels/9.0.9": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-AEgG1sVSp3H7oNYoXi350GeUnZdnP38EQHNK0kN5HCC6KoVoEkuTVr40lrVag99pd/NBr3tdNjPFElLLPI5BQg==",
-      "path": "system.threading.channels/9.0.9",
-      "hashPath": "system.threading.channels.9.0.9.nupkg.sha512"
     }
   }
 }

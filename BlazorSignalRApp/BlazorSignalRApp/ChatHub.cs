@@ -1,13 +1,20 @@
-﻿using Microsoft.AspNetCore.Authorization;
+﻿using BlazorSignalRApp.Dbcontext;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.SignalR;
 
 namespace BlazorSignalRApp;
 
 [Authorize]
-public class ChatHub:Hub
+public class ChatHub : Hub
 {
-    public async Task SendMessage(string user, string message)
+    private readonly UserIdentityDbcontext dbcontext;
+
+    public ChatHub(UserIdentityDbcontext dbcontext)
     {
-        await Clients.All.SendAsync("ReceiveMessage", user, message);
-    }   
+        this.dbcontext = dbcontext;
+    }
+    public async Task SendMessage(string userName, string message)
+    {
+        await Clients.All.SendAsync("ReceiveMessage", userName, message);
+    }
 }
